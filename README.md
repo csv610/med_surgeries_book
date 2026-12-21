@@ -8,7 +8,7 @@ This manuscript is intended as an educational reference for healthcare students 
 
 ## Repository contents
 
-- `medical_surgeries.tex` — Main document, front matter, shared formatting, and chapter order.
+- `med_surgeries.tex` — Main document, front matter, shared formatting, and chapter order.
 - `chapters/` — Procedure chapters and surgical reference appendices included in the book.
 - `EXPANSION_GUIDE.md` — Editorial, structural, and LaTeX guidance for maintaining and expanding chapters.
 - `medical_board_readiness_assessment.md` — Medical board readiness assessment.
@@ -22,14 +22,14 @@ Install TeX Live or MiKTeX with `pdflatex` and the document's required packages:
 From the repository root, compile the main document twice to update the table of contents and cross-references:
 
 ```sh
-pdflatex medical_surgeries.tex
-pdflatex medical_surgeries.tex
+pdflatex med_surgeries.tex
+pdflatex med_surgeries.tex
 ```
 
 The generated file is `medical_surgeries.pdf`. Git ignores the PDF and LaTeX auxiliary files.
 
 ## Contributing chapter updates
 
-Read `EXPANSION_GUIDE.md` before editing chapter content. It specifies the required section order, formatting rules, and content expectations. Keep each chapter's `\\include{chapters/...}` entry in `medical_surgeries.tex` so the chapter remains in the book.
+Read `EXPANSION_GUIDE.md` before editing chapter content. It specifies the required section order, formatting rules, and content expectations. Keep each chapter's `\\include{chapters/...}` entry in `med_surgeries.tex` so the chapter remains in the book.
 
 When revising clinical material, use authoritative, current sources and include citations in the chapter. After making changes, compile the book and inspect the PDF for build errors, missing content, and page-layout problems.
